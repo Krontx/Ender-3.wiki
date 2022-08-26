@@ -380,10 +380,11 @@ a. Go to [Teaching tech](https://teachingtechyt.github.io/calibration.html) and 
 
 * Frame Check
 * PID Autotune
-* Extruder E-Steps Calibration
 * First Layer 
 * Baseline Print
+* Extruder E-Steps Calibration
 * XYZ steps Calibration
+* Stepper Motor Current Tuning
 * Linear Advance Tuning
 * Slicer Flow Calibration
 * Temperature Tuning
@@ -403,11 +404,13 @@ b. In the future, when performing some actions calibration will be required
 * First Layer
 * Baseline print
 * Extruder E-Steps Calibration
+* Stepper Motor Current Tuning
 * Baseline Print
 * Linear Advance Tuning
 * Temperature Tuning
 * Retraction Tuning
 * Acceleration Tuning
+
 
 ***
 
@@ -419,7 +422,6 @@ b. In the future, when performing some actions calibration will be required
 * Slicer Flow Calibration
 * Temperature Tuning
 * Retraction Tuning
-
 
 ***
 

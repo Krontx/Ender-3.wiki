@@ -277,8 +277,7 @@ g. On Configuration.h the following must be tweaked/ uncommented
 
 ***
 
-
-> #define DEFAULT_AXIS_STEPS_PER UNIT
+> #define DEFAULT_AXIS_STEPS_PER_UNIT   { 80, 80, 400, 141.5 }
 
 ***
 

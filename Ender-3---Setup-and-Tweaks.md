@@ -11,7 +11,7 @@
 
 ## 1. Installing Octoprint
 
-a. Download **Raspberry Pi Imager** from https://www.raspberrypi.com/software/
+a. Download **Raspberry Pi Imager** from [here](https://www.raspberrypi.com/software/)
 
 ![image](https://user-images.githubusercontent.com/73203110/186883084-abfa3373-e993-4342-971b-5c4db6bad111.png)
 
@@ -46,13 +46,13 @@ e. Complete the setup Wizard for OctoPI, your installation is up and running
 
 ## 2. Connect to your Raspberry PI using SSH
 
-a. Download and install PUTTY from: https://www.putty.org/  or https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+a. Download and install PUTTY from: [Official](https://www.putty.org/)  or [Direct link](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 b. Connect to the raspberry Pi using its IP 
 c. SSH Default credendials are: 
 * username: pi
 * password: raspberry
 
-d. If still need additional help go to : https://howchoo.com/g/mgi3mdnlnjq/how-to-log-in-to-a-raspberry-pi-via-ssh
+d. If still need additional help go to : [here](https://howchoo.com/g/mgi3mdnlnjq/how-to-log-in-to-a-raspberry-pi-via-ssh)
 
 ## 3. Installing Octodash
 
@@ -61,13 +61,13 @@ a. Make sure your Raspberry Pi is up to date, run the following commands on the 
 
 > sudo apt full-upgrade
 
-b. Make sure your Octoprint is up to date, navigate to your settings window visiting http://octopi.local/ 
+b. Make sure your Octoprint is up to date, navigate to your settings window visiting: http://octopi.local/ 
 
-c. Go to the official website: https://unchartedbull.github.io/OctoDash/index.html
+c. Go to the official website: [Here](https://unchartedbull.github.io/OctoDash/index.html)
 
 d. Run the installation script: bash <(wget -qO- https://github.com/UnchartedBull/OctoDash/raw/main/scripts/install.sh) 
 
-e. If for some reason the installation script does not start perform a manual installation 
+e. If for some reason the installation script does not start perform a manual installation: 
 https://github.com/UnchartedBull/OctoDash/wiki/Installation#manual-installation
 
 f. During the setup you may get and prompt indicating that ? Please specify OctoPrints full virtualenv path manually (no trailing slash) 
@@ -76,6 +76,8 @@ it should be either:
 
 > /home/octoprint/OctoPrint/venv
 
+g. If there are any issues visit the official troubleshooting page: https://github.com/UnchartedBull/OctoDash/wiki/Troubleshooting
+
 ## 4. Installing GPIO Screen on your raspberry PI: Adafruit PiTFT 3.5" Resistive touchscreen
 
 a. Navigate to the official resources:
@@ -83,3 +85,38 @@ a. Navigate to the official resources:
 
 > https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install-2
 
+b. If installing Raspberry Pi upside down and using 270 instead of 90 for landscape rotation, the screen input will have the axis reversed.
+Therefore install lightdm > Install Adafruit screen > Remove lightdm:
+
+**Installing LigthDM**
+> sudo apt update
+
+> sudo apt install lightdm 
+
+**Installing Screen: Interactive installation**
+> sudo python3 adafruit-pitft.py
+
+* On the prompt: Would you like the console to appear on the PiTFT display? Indicate No(n)
+
+![image](https://user-images.githubusercontent.com/73203110/186895282-f4c138df-099d-45bf-9fb8-e4f07b36fa7c.png)
+
+
+* On the prompt: Would you like the HDMI display to mirror to the PiTFT display? Indicate Yes(y)
+
+![image](https://user-images.githubusercontent.com/73203110/186895479-1369a810-d994-4d7f-9e40-adc054bacaf7.png)
+
+> sudo apt remove lightdm 
+
+* Finally reboot your Pi, it all should be working otherwise check [Issues](https://github.com/UnchartedBull/OctoDash/issues/1029)
+
+> Sudo reboot 
+
+c. If the screen is laggy you might need to overclock your raspberry pi and update its screen refresh rate
+
+> sudo nano /boot/config.txt
+
+> Scroll down (using the arrows)to the section "#uncomment to overclock the arm. 700MHZ is the default" and uncomment the second line "arm_freq=800"
+
+> Scroll down to the section # --- added by adafruit-pitft-helper -
+
+> Switch the speed to 60000000 and fps to 60: dtoverlay=pitft35-resistive,rotate=90,speed=60000000,fps=60 

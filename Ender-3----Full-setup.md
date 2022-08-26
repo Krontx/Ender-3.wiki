@@ -327,3 +327,35 @@ g. On Configuration.h the following must be tweaked/ uncommented
 
 ***
 
+
+h. On Configuration_adv.h the following must be tweaked/ uncommented
+
+> #define POWER_LOSS_RECOVERY
+
+
+***
+
+> #define BABYSTEPPING
+
+
+***
+
+> #define PROBE_OFFSET_WIZARD 
+
+***
+
+> #define LIN_ADVANCE
+
+***
+
+> #define ADVANCED_PAUSE_FEATURE
+
+***
+
+  #define MARLIN_BRICKOUT
+
+  #define MARLIN_INVADERS
+
+  #define MARLIN_SNAKE
+
+***

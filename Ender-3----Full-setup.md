@@ -373,3 +373,35 @@ j. Install the firmware
 * Copy your built firmware into the microSD.
 * Insert MicroSD in 3D Printer.
 * Turn OFF and ON, it will flash the firmware and remove the flashable version from the MicroSD upon completion.
+
+## 8. Calibrating your 3D printer 
+
+a. Go to [Teaching tech](https://teachingtechyt.github.io/calibration.html) and follow the calibration guides in the following order:
+
+* Frame Check
+* PID Autotune
+* Extruder E-Steps Calibration
+* First Layer 
+* Baseline Print
+* XYZ steps Calibration
+* Linear Advance Tuning
+
+b. In the future, when performing some actions calibration will be required
+
+**Moving the 3D Printer location**
+* Frame Check
+
+**Changing Extruder/Hot end/Silicone sock/Cooling fans/Ducts/Bed or Nozzle changes**
+* PID Autotune
+* Extruder E-Steps Calibration
+* Baseline Print
+*Linear Advance Tuning
+
+**Frame or component replaced or disassembled **
+* First Layer
+* Baseline print
+
+**Filament change**
+* First Layer
+* Baseline print
+* Linear Advance Turning

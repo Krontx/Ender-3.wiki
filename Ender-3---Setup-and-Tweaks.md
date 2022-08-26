@@ -1,4 +1,4 @@
-# Full setup Guide
+# Full Guide
 
 ## Hardware
 * Raspberry Pi 4 Model B
@@ -19,3 +19,12 @@ c. Choose OS > Other Specific-Purpose OS> 3D Printing > OctoPi
 
 ![image](https://user-images.githubusercontent.com/73203110/186883848-598f62f9-143f-4aef-b032-37073b00f852.png)
 
+c. Clic gear icon > Checkmark and fill options > Choose Wireless country > Clic on Save
+
+Checkmark options to enable:
+
+* Enable SSH
+* Set username and password
+* Configure Wireless LAN
+
+![image](https://user-images.githubusercontent.com/73203110/186884964-75e8630f-81ae-4489-84a4-84e7f6c0968f.png)

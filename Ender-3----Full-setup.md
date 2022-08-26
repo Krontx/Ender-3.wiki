@@ -171,3 +171,71 @@ I removed the beep indication at the start and finish of the bed levelling and p
 > M155 S3  ; reset temperature reporting
 
 > M117 Bed mesh levels completed ; send message to printer display
+
+## 6. Preparing Slicer
+
+a. Download and install Cura: [Here](https://ultimaker.com/software/ultimaker-cura)
+
+b. Login to your account
+
+c. Add printer
+
+d. Connect printer to Octoprint Settings > Printer > Manage Printers > Connect to OctoPrint > Request API
+
+![image](https://user-images.githubusercontent.com/73203110/186904037-a4bdfba2-8c12-4af2-a04c-48f4d6d6a200.png)
+
+e.  Add start and end G-code Settings > Printer > Manage Printers > Machine Settings
+
+![image](https://user-images.githubusercontent.com/73203110/186904849-0e004e8b-73d2-4abf-a521-60163ee95e36.png)
+
+
+**Start G-code**
+> ; Ender 3 Custom Start G-code
+
+> G92 E0 ; Reset Extruder
+
+> G28 ; Home all axes
+
+> @BEDLEVELVISUALIZER
+
+> G29 ; Auto bed-level (BL-Touch)
+
+> G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
+
+> G1 X0.1 Y20 Z0.3 F5000.0 ; Move to start position
+
+> G1 X0.1 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line
+
+> G1 X0.4 Y200.0 Z0.3 F5000.0 ; Move to side a little
+
+> G1 X0.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line
+
+> G92 E0 ; Reset Extruder
+
+> G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
+
+> G1 X5 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish
+
+
+**End G-code**
+> G91 ;Relative positioning
+
+> G1 E-2 F2700 ;Retract a bit
+
+> G1 E-2 Z0.2 F2400 ;Retract and raise Z
+
+> G1 X5 Y5 F3000 ;Wipe out
+
+> G1 Z10 ;Raise Z more
+
+> G90 ;Absolute positioning
+
+## 7. Setting up the firmware (Custom Board SKR Mini E3 V2)
+
+a. Go to the full video guide: [Here](https://youtu.be/ire4ZcAUsjA)
+
+b. Download Visual Studio Code [Here](https://code.visualstudio.com/)
+
+c. On Visual Studio Code, go to Extension and download **PlatformIO IDE** and **Auto Build Marlin**
+
+d. Download the latest Marlin Firmware: [Here](https://marlinfw.org/)

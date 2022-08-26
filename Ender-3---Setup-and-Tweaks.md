@@ -4,6 +4,7 @@
 
 * Ender 3
 * SKR Mini E3 V2
+* ANTCLABS BLTouch
 * Raspberry Pi 4 Model B
 * Adafruit 3.5" Resistive Screen
 
@@ -45,5 +46,32 @@ e. Complete the setup Wizard for OctoPI, your installation is up and running
 
 ## 1. Connect to your Raspberry PI using SSH
 
-a. Download PUTTY from: https://www.putty.org/  or https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+a. Download and install PUTTY from: https://www.putty.org/  or https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+b. Connect to the raspberry Pi using its IP 
+c. SSH Default credendials are: 
+* username: pi
+* password: raspberry
 
+d. If still need additional help go to : https://howchoo.com/g/mgi3mdnlnjq/how-to-log-in-to-a-raspberry-pi-via-ssh
+
+## 2. Installing Octodash
+
+a. Make sure your Raspberry Pi is up to date, run the following commands on the SSH Terminal
+> sudo apt update
+
+> sudo apt full-upgrade
+
+b. Make sure your Octoprint is up to date, navigate to your settings window visiting http://octopi.local/ 
+
+c. Go to the official website: https://unchartedbull.github.io/OctoDash/index.html
+
+d. Run the installation script: bash <(wget -qO- https://github.com/UnchartedBull/OctoDash/raw/main/scripts/install.sh) 
+
+e. If for some reason the installation script does not start perform a manual installation 
+https://github.com/UnchartedBull/OctoDash/wiki/Installation#manual-installation
+
+f. During the setup you may get and prompt indicating that ? Please specify OctoPrints full virtualenv path manually (no trailing slash) 
+it should be either: 
+> /home
+
+> /home/octoprint/OctoPrint/venv

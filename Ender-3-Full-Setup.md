@@ -336,6 +336,7 @@ h. On Configuration_adv.h the following must be tweaked/ uncommented
 ***
 
 > #define BABYSTEPPING
+> #define BABYSTEP_ZPROBE_OFFSET
 
 
 ***

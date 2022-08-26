@@ -28,3 +28,9 @@ Checkmark options to enable:
 * Configure Wireless LAN
 
 ![image](https://user-images.githubusercontent.com/73203110/186884964-75e8630f-81ae-4489-84a4-84e7f6c0968f.png)
+
+d. Once the wizard is over with the process of Downloading > Verifying > Writing > Verifying
+
+* Insert Memory Card in Raspberry Pi
+* Wait until ACT green LED stops blinking on your device
+* Open http://octopi.local/ or use a Network Scannner app to find the IP the router has given to you Raspberry PI

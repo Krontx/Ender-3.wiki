@@ -359,3 +359,17 @@ h. On Configuration_adv.h the following must be tweaked/ uncommented
   #define MARLIN_SNAKE
 
 ***
+
+i. Verify environment before compiling (Compiling not using Marlin Autobuild)
+
+* Check board name on Configuration.h #define MOTHERBOARD BOARDNAME
+* Marlin 2.x.x > Marlin > src > pins > pins.h and search for BOARDNAME (BTT_SKR_MINI_E3_V2)
+* Copy the environment name and paste in the platformio.ini default_envs = STM32F103RE_btt
+
+
+
+j. Install the firmware 
+* Find the built firmware on Visual Code file explorer: Marlin 2.x.x > .pio  clic on Reveal on File Explorer
+* Copy your built firmware into the microSD.
+* Insert MicroSD in 3D Printer.
+* Turn OFF and ON, it will flash the firmware and remove the flashable version from the MicroSD upon completion.

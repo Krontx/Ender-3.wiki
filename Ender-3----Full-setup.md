@@ -240,5 +240,37 @@ c. On Visual Studio Code, go to Extension and download **PlatformIO IDE** and **
 
 d. Download the latest Marlin Firmware and the sample configuration files: [Here](https://marlinfw.org/)
 
-e. On configuration browse to `config > examples > Creality > Ender-3 > BigTreeTech SKR Mini E3 2.0 ` copy the files in there and paste them to Marlin-2.x.x\Marlin
+e. On configuration browse to `config > examples > Creality > Ender-3 > BigTreeTech SKR Mini E3 2.0` copy the files in there and replace the one in Marlin-2.x.x\Marlin
+
+f. Using Platform IO open the firmware files and start modifying the firmware to match your needs
+
+g. On Configuration.h the following must be tweaked/ uncommented
+
+> #define CUSTOM_MACHINE_NAME "RobotoPrint"
+
+> #define PIDTEMP
+
+>> #define DEFAULT_Kp  23.90
+
+>> #define DEFAULT_Ki   1.65
+
+>> #define DEFAULT_Kd  86.50
+
+> #define PIDTEMPBED
+
+>> #define DEFAULT_bedKp 197.28
+
+>> #define DEFAULT_bedKi 37.36
+
+>> #define DEFAULT_bedKd 694.44
+
+> #define PREVENT_COLD_EXTRUSION
+
+> #define DEFAULT_AXIS_STEPS_PER UNIT
+
+> #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+
+> #define USE_PROBE_FOR_Z_HOMING
+
+
 

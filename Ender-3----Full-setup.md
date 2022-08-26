@@ -1,4 +1,4 @@
-# Full Guide
+# Complete Guide
 
 ## Hardware
 
@@ -135,3 +135,39 @@ e. By default Octodash will enter sleep mode if Octoprint is not setup properly,
 
 ![image](https://user-images.githubusercontent.com/73203110/186900018-8ca23bf0-1acf-4043-b9a5-c277e06cb1c5.png)
 
+## 5. Setting up Octoprint
+
+a. Install popular plugins
+
+* Bed visualizer
+* Octolapse
+* BLTouch Plugin
+* Cura Thumbnails
+* Filament Manager
+
+b. Add Gcode for Be Visualizer to work, find it [here](https://github.com/jneilliii/OctoPrint-BedLevelVisualizer/blob/master/wiki/gcode-examples.md)
+
+I removed the beep indication at the start and finish of the bed levelling and prefer not to save to EEPROM but to remesh on every print.
+> M140 S60 ; starting by heating the bed for nominal mesh accuracy
+
+> M117 Homing all axes ; send message to printer display
+
+> G28      ; home all axes
+
+> M420 S0  ; Turning off bed leveling while probing, if firmware is set ; to restore after G28
+
+> M117 Heating the bed ; send message to printer display
+
+> M190 S60 ; waiting until the bed is fully warmed up
+
+> M117 Creating the bed mesh levels ; send message to printer display
+
+> M155 S30 ; reduce temperature reporting rate to reduce output pollution
+
+> @BEDLEVELVISUALIZER	; tell the plugin to watch for reported mesh
+
+> G29 T	   ; run bilinear probing
+
+> M155 S3  ; reset temperature reporting
+
+> M117 Bed mesh levels completed ; send message to printer display

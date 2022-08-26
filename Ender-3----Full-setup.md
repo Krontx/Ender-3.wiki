@@ -238,4 +238,7 @@ b. Download Visual Studio Code [Here](https://code.visualstudio.com/)
 
 c. On Visual Studio Code, go to Extension and download **PlatformIO IDE** and **Auto Build Marlin**
 
-d. Download the latest Marlin Firmware: [Here](https://marlinfw.org/)
+d. Download the latest Marlin Firmware and the sample configuration files: [Here](https://marlinfw.org/)
+
+e. On configuration browse to `config > examples > Creality > Ender-3 > BigTreeTech SKR Mini E3 2.0 ` copy the files in there and paste them to Marlin-2.x.x\Marlin
+

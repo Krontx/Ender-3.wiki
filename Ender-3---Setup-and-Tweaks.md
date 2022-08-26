@@ -44,7 +44,7 @@ d. Once the wizard is over with the process of Downloading > Verifying > Writing
 e. Complete the setup Wizard for OctoPI, your installation is up and running
 
 
-## 1. Connect to your Raspberry PI using SSH
+## 2. Connect to your Raspberry PI using SSH
 
 a. Download and install PUTTY from: https://www.putty.org/  or https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 b. Connect to the raspberry Pi using its IP 
@@ -54,7 +54,7 @@ c. SSH Default credendials are:
 
 d. If still need additional help go to : https://howchoo.com/g/mgi3mdnlnjq/how-to-log-in-to-a-raspberry-pi-via-ssh
 
-## 2. Installing Octodash
+## 3. Installing Octodash
 
 a. Make sure your Raspberry Pi is up to date, run the following commands on the SSH Terminal
 > sudo apt update
@@ -75,3 +75,11 @@ it should be either:
 > /home
 
 > /home/octoprint/OctoPrint/venv
+
+## 4. Installing GPIO Screen on your raspberry PI: Adafruit PiTFT 3.5" Resistive touchscreen
+
+a. Navigate to the official resources:
+> https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate
+
+> https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install-2
+

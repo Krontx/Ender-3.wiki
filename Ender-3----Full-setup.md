@@ -385,23 +385,48 @@ a. Go to [Teaching tech](https://teachingtechyt.github.io/calibration.html) and 
 * Baseline Print
 * XYZ steps Calibration
 * Linear Advance Tuning
+* Slicer Flow Calibration
+* Temperature Tuning
+* Retraction Tuning
+* Acceleration Tuning
 
 b. In the future, when performing some actions calibration will be required
 
 **Moving the 3D Printer location**
 * Frame Check
 
-**Changing Extruder/Hot end/Silicone sock/Cooling fans/Ducts/Bed or Nozzle changes**
-* PID Autotune
-* Extruder E-Steps Calibration
-* Baseline Print
-*Linear Advance Tuning
+***
 
-**Frame or component replaced or disassembled **
+**Changing any printer part or component: Hot end/ Silicone sockets/ Extruder/ etc**
+
+* PID Autotune
 * First Layer
 * Baseline print
+* Extruder E-Steps Calibration
+* Baseline Print
+* Linear Advance Tuning
+* Temperature Tuning
+* Retraction Tuning
+* Acceleration Tuning
+
+***
 
 **Filament change**
+
 * First Layer
 * Baseline print
 * Linear Advance Turning
+* Slicer Flow Calibration
+* Temperature Tuning
+* Retraction Tuning
+
+
+***
+
+**Trying to print Flexible filament**
+* Speed & Max Flow Tuning
+
+
+***
+
+

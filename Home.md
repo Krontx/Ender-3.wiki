@@ -1,1 +1,0 @@
-Welcome to the Ender-3 + Raspberry Pi 4 Model B + Adafruit 3.5" Resistive Screen - Step by Step Guide

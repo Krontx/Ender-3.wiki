@@ -1,0 +1,21 @@
+# Full setup Guide
+
+## Hardware
+* Raspberry Pi 4 Model B
+* Adafruit 3.5" Resistive Screen
+
+## 1. Installing Octoprint
+
+a. Download **Raspberry Pi Imager** from https://www.raspberrypi.com/software/
+
+![image](https://user-images.githubusercontent.com/73203110/186883084-abfa3373-e993-4342-971b-5c4db6bad111.png)
+
+
+b. Install and Open the Pi imager
+
+![image](https://user-images.githubusercontent.com/73203110/186883413-7369d07c-f0c9-4b36-b28f-d6b03a533878.png)
+
+c. Choose OS > Other Specific-Purpose OS> 3D Printing > OctoPi
+
+![image](https://user-images.githubusercontent.com/73203110/186883848-598f62f9-143f-4aef-b032-37073b00f852.png)
+

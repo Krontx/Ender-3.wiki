@@ -1,8 +1,12 @@
 # Full Guide
 
 ## Hardware
+
+* Ender 3
+* SKR Mini E3 V2
 * Raspberry Pi 4 Model B
 * Adafruit 3.5" Resistive Screen
+
 
 ## 1. Installing Octoprint
 
@@ -33,4 +37,13 @@ d. Once the wizard is over with the process of Downloading > Verifying > Writing
 
 * Insert Memory Card in Raspberry Pi
 * Wait until ACT green LED stops blinking on your device
-* Open http://octopi.local/ or use a Network Scannner app to find the IP the router has given to you Raspberry PI
+* Open http://octopi.local/ or use a Network Scannner app to find the IP the router has given to you Raspberry PI 
+* Make sure both the PC and the Raspberry PI are connected to the same router in a Multi-Router WLAN
+
+e. Complete the setup Wizard for OctoPI, your installation is up and running
+
+
+## 1. Connect to your Raspberry PI using SSH
+
+a. Download PUTTY from: https://www.putty.org/  or https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+

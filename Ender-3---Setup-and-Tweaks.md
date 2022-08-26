@@ -115,7 +115,7 @@ c. If the screen is laggy you might need to overclock your raspberry pi and upda
 
 > sudo nano /boot/config.txt
 
-> Scroll down (using the arrows)to the section "#uncomment to overclock the arm. 700MHZ is the default" and uncomment the second line "arm_freq=800"
+> Scroll down to the section "#uncomment to overclock the arm. 700MHZ is the default" and uncomment the second line "arm_freq=800"
 
 > Scroll down to the section # --- added by adafruit-pitft-helper -
 

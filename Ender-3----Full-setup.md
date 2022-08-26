@@ -248,6 +248,9 @@ g. On Configuration.h the following must be tweaked/ uncommented
 
 > #define CUSTOM_MACHINE_NAME "RobotoPrint"
 
+
+***
+
 > #define PIDTEMP
 
 >> #define DEFAULT_Kp  23.90
@@ -255,6 +258,9 @@ g. On Configuration.h the following must be tweaked/ uncommented
 >> #define DEFAULT_Ki   1.65
 
 >> #define DEFAULT_Kd  86.50
+
+***
+
 
 > #define PIDTEMPBED
 
@@ -264,13 +270,60 @@ g. On Configuration.h the following must be tweaked/ uncommented
 
 >> #define DEFAULT_bedKd 694.44
 
+***
+
+
 > #define PREVENT_COLD_EXTRUSION
 
+***
+
+
 > #define DEFAULT_AXIS_STEPS_PER UNIT
+
+***
 
 > #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
 
 > #define USE_PROBE_FOR_Z_HOMING
 
+> #define BLTOUCH
 
+> #define Z_SAFE_HOMING
+
+> #define NOZZLE_TO_PROBE_OFFSET { -40, -10, -0.85 }
+
+> #if PROBE_SELECTED && !IS_KINEMATIC
+
+> > #define PROBING_MARGIN_LEFT 30
+
+> > #define PROBING_MARGIN_RIGHT 30
+
+> > #define PROBING_MARGIN_FRONT 25 
+
+> > #define PROBING_MARGIN_BACK 25
+
+***
+
+> #define AUTO_BED_LEVELING_BILINEAR
+
+
+> #define LCD_BED_LEVELING
+
+
+> #define LCD_BED_TRAMMING
+
+
+***
+
+
+> #define X_BED_SIZE 235
+
+
+> #define Y_BED_SIZE 235
+
+
+> #define Z_MAX_POS 250
+
+
+***
 

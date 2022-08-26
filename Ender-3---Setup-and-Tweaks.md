@@ -120,3 +120,18 @@ c. If the screen is laggy you might need to overclock your raspberry pi and upda
 > Scroll down to the section # --- added by adafruit-pitft-helper -
 
 > Switch the speed to 60000000 and fps to 60: dtoverlay=pitft35-resistive,rotate=90,speed=60000000,fps=60 
+
+d. Octodash should be up and running, complete the setup wizard to connect it to OctoPrint, you can simplify the process by requesting the API key and approving it on http://octopi.local/ 
+
+![image](https://user-images.githubusercontent.com/73203110/186899211-446dc55a-8666-4e23-b592-382c513d44fa.png)
+
+e. By default Octodash will enter sleep mode if Octoprint is not setup properly, therefore perform the following fixes:
+
+* On Octoprint enable  **Save connection settings** and **Auto-connect on server startup**.
+
+![image](https://user-images.githubusercontent.com/73203110/186899592-fb9a5264-c028-491b-940d-755179d4b16b.png)
+
+* On Octoprint settings enable Allow Cross Origin Resource Sharing (CORS)
+
+![image](https://user-images.githubusercontent.com/73203110/186900018-8ca23bf0-1acf-4043-b9a5-c277e06cb1c5.png)
+

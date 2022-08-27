@@ -188,6 +188,10 @@ e.  Add start and end G-code Settings > Printer > Manage Printers > Machine Sett
 
 ![image](https://user-images.githubusercontent.com/73203110/186904849-0e004e8b-73d2-4abf-a521-60163ee95e36.png)
 
+f. Add Cura Thumbnails to the post-processing tab, define 300px for width and height
+
+![image](https://user-images.githubusercontent.com/73203110/187006164-b126e209-26c1-4a7f-a966-003416d0d8db.png)
+
 
 **Start G-code**
 > ; Ender 3 Custom Start G-code

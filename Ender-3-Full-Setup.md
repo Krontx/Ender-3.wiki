@@ -144,6 +144,8 @@ a. Install popular plugins
 * BLTouch Plugin
 * Cura Thumbnails
 * Filament Manager
+* TabOrder
+* Cura Thumbnails
 
 b. Add Gcode for Be Visualizer to work, find it [here](https://github.com/jneilliii/OctoPrint-BedLevelVisualizer/blob/master/wiki/gcode-examples.md)
 

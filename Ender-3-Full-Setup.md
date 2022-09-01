@@ -345,6 +345,7 @@ h. On Configuration_adv.h the following must be tweaked/ uncommented
 ***
 
 > #define BABYSTEPPING
+
 > #define BABYSTEP_ZPROBE_OFFSET
 
 
@@ -355,6 +356,7 @@ h. On Configuration_adv.h the following must be tweaked/ uncommented
 ***
 
 > #define LIN_ADVANCE
+
 > #define LIN_ADVANCE_K 0.5
 
 ***

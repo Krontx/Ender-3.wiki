@@ -238,7 +238,7 @@ f. Add Cura Thumbnails to the post-processing tab, define 300px for width and he
 
 ## 7. Setting up the firmware (Custom Board SKR Mini E3 V2)
 
-a. Go to the full video guide: [Here](https://youtu.be/ire4ZcAUsjA)
+a. Go to the full video guide: [Here](https://youtu.be/ire4ZcAUsjA) , Start the video on min 5:10
 
 b. Download Visual Studio Code [Here](https://code.visualstudio.com/)
 
@@ -292,6 +292,8 @@ g. On Configuration.h the following must be tweaked/ uncommented
 > #define USE_PROBE_FOR_Z_HOMING
 
 > #define BLTOUCH
+
+> #define Z_MIN_PROBE_REPEATABILITY_TEST
 
 > #define Z_SAFE_HOMING
 

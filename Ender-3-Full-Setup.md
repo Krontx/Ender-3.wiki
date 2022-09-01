@@ -293,6 +293,8 @@ g. On Configuration.h the following must be tweaked/ uncommented
 
 > #define BLTOUCH
 
+> #define GRID_MAX_POINTS_X 3
+
 > #define Z_MIN_PROBE_REPEATABILITY_TEST
 
 > #define Z_SAFE_HOMING

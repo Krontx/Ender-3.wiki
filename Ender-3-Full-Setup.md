@@ -256,7 +256,7 @@ d. Connect printer to Octoprint Settings > Printer > Manage Printers > Connect t
 
 e.  Add start and end G-code Settings > Printer > Manage Printers > Machine Settings
 
-![image](https://user-images.githubusercontent.com/73203110/186904849-0e004e8b-73d2-4abf-a521-60163ee95e36.png)
+![image](https://user-images.githubusercontent.com/73203110/191308558-a6aee132-8a10-4dc8-9e5c-86d94932d166.png)
 
 f. Add Cura Thumbnails to the post-processing tab, define 300px for width and height
 

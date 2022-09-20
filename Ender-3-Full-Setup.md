@@ -206,6 +206,39 @@ M104 T0 S0 ; extruder heater off
 M140 S0 ; heated bed heater off
 M300 S880 P300 ; beep to show its finished
 
+> Cura Thumbnails
+
+* Use inline thumbnails. Enable
+* Scale image. Enable and 50%
+* Position inline image to the left. Enable
+* Align image. Left
+* Set file list height. 306px
+
+> File manager 
+
+*Enable Checkboxes
+
+> Firmware Check
+
+* Disable warnings of severity "info"
+Check this to disable warnings from firmware checks that are only of informational "heads-up" nature, like running a firmware development build.
+
+> Spool Manager
+
+* General > Currency symbol > RD$
+
+> Tab order
+
+* Gcodeviewer >  fas fa-file-alt    > Magenta > No tab name
+* Control     >  fas fa-arrows-alt  >   Red   > No tab name
+* Bed level   >  fas fa-bed         >   Blue  > No tab name
+* Temp        >  fas fa-thermometer >   Cyan  > No tab name
+* Terminal    >  fas fa-terminal    >  Green  > No tab name
+* Timelapse   >  fas fa-camera-retr > Orange  > No tab name
+* Cont Print  >  fas fa-retweet     > Purple  > No tab name
+* Spool Man   >  fas fa-database    > Green   > No tab name
+* File Man    >  far fa-folder-open > Black   > No tab name
+
 ## 6. Preparing Slicer
 
 a. Download and install Cura: [Here](https://ultimaker.com/software/ultimaker-cura)

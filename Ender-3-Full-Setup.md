@@ -153,7 +153,7 @@ a. Install popular plugins
 * Tab Order
 
 
-c. Some plugins require extra configuration:
+b. Some plugins require extra configuration:
 
 > Bed visualizer
 

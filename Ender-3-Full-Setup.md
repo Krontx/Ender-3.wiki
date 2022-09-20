@@ -239,6 +239,9 @@ Check this to disable warnings from firmware checks that are only of information
 * Spool Man   >  fas fa-database    > Green   > No tab name
 * File Man    >  far fa-folder-open > Black   > No tab name
 
+> Display Layer progress
+
+* Show missing Layer-Indicator Warning after file selection > Disable
 ## 6. Preparing Slicer
 
 a. Download and install Cura: [Here](https://ultimaker.com/software/ultimaker-cura)

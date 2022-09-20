@@ -154,9 +154,10 @@ a. Install popular plugins
 
 
 c. Some plugins require extra configuration:
+
 > Bed visualizer
 
-*Collection > Gcode
+* Collection > Gcode script
 
 M140 S60 ; starting by heating the bed for nominal mesh accuracy
 G28      ; home all axes
@@ -174,6 +175,7 @@ M84 X Y E ;Disable all steppers but Z
 > Continous Print:
 
 * Bed Clearing script
+
 G04 S600; Wait 10 minutes
 G1 X90 Y225 Z20 F3000; Move up and back
 M300 S3520 P200;A7
@@ -191,6 +193,7 @@ G28 ;Home
 G1 Z5 F3000 ;Move Z Axis up
 
 * Finished script
+
 M18 ; disable steppers
 M104 T0 S0 ; extruder heater off
 M140 S0 ; heated bed heater off

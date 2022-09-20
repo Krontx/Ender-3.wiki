@@ -146,6 +146,11 @@ a. Install popular plugins
 * Filament Manager
 * TabOrder
 * Cura Thumbnails
+* DisplayLayerProgress Plugin
+* FileManager
+* Obico for OctoPrint
+* SpoolManager Plugin
+* Tab Order
 
 b. Add Gcode for Be Visualizer to work, find it [here](https://github.com/jneilliii/OctoPrint-BedLevelVisualizer/blob/master/wiki/gcode-examples.md)
 

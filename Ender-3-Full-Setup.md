@@ -176,7 +176,7 @@ M84 X Y E ;Disable all steppers but Z
 
 * Bed Clearing script
 
-G04 S600; Wait 10 minutes
+M190 R35; Wait until bed is 35 degrees
 G1 X90 Y225 Z20 F3000; Move up and back
 M300 S3520 P200;A7
 M300 S4698.63 P200;D8

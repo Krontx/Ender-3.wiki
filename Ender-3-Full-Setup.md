@@ -156,6 +156,7 @@ a. Install popular plugins
 b. Some plugins require extra configuration:
 
 > Bed visualizer
+* Enable webcam while processing 
 
 * Collection > Gcode script
 

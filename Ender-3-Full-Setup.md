@@ -135,6 +135,21 @@ e. By default Octodash will enter sleep mode if Octoprint is not setup properly,
 
 ![image](https://user-images.githubusercontent.com/73203110/186900018-8ca23bf0-1acf-4043-b9a5-c277e06cb1c5.png)
 
+## 4. Installing GPIO Screen on your raspberry PI: TFT Touch Screen Controller: XPT2046
+
+
+a. Navigate to the official resources:
+> https://github.com/CytronTechnologies/xpt2046-LCD-Driver-for-Raspberry-Pi
+
+or run the following commands
+
+> git clone https://github.com/goodtft/LCD-show.git
+> sudo chmod -R 755 LCD-show
+> cd LCD-show/
+> sudo ./LCD35-show
+> cd ../LCD-show/
+> sudo ./rotate.sh 180
+
 ## 5. Setting up Octoprint
 
 a. Install popular plugins

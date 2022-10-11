@@ -203,7 +203,11 @@ c. If the screen is laggy you might need to overclock your raspberry pi and upda
 
     sudo nano /boot/config.txt
 
-> Scroll down to the section 
+> Scroll down to the section "#uncomment to overclock the arm. 700MHZ is the default" and uncomment the second line 
+
+    arm_freq=800
+
+> Then scroll down to the section 
 
     dtoverlay=tft35a:rotate=270 
 

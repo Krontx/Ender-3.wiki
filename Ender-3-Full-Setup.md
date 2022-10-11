@@ -7,6 +7,7 @@
 * ANTCLABS BLTouch
 * Raspberry Pi 4 Model B
 * Adafruit 3.5" Resistive Screen
+* Generic XPT2046 3.5" Resistive Screen
 
 
 ## 1. Installing Octoprint

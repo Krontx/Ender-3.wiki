@@ -112,7 +112,7 @@ Therefore install lightdm > Install Adafruit screen > Remove lightdm:
 * Finally reboot your Pi, it all should be working otherwise check [Issues](https://github.com/UnchartedBull/OctoDash/issues/1029)
 
 
-    sudo reboot
+      sudo reboot
 
 
 c. If the screen is laggy you might need to overclock your raspberry pi and update its screen refresh rate

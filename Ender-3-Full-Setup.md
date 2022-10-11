@@ -184,6 +184,7 @@ Once the calibration is done copy the results shown on Putty to 99-calibration.c
 
 
 Section "InputClass"
+
         Identifier      "calibration"
         MatchProduct    "ADS7846 Touchscreen"
         Option  "Calibration"   "3969 223 239 3912"

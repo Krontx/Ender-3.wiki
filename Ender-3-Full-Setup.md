@@ -184,7 +184,7 @@ Once the calibration is done copy the results shown on Putty to 99-calibration.c
 
  
 
-Section "InputClass"
+`Section "InputClass"`
 
 Section "InputClass"
 

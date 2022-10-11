@@ -57,9 +57,9 @@ d. If still need additional help go to : [here](https://howchoo.com/g/mgi3mdnlnj
 ## 3. Installing Octodash
 
 a. Make sure your Raspberry Pi is up to date, run the following commands on the SSH Terminal
-> sudo apt update
 
-> sudo apt full-upgrade
+    sudo apt update
+    sudo apt full-upgrade
 
 b. Make sure your Octoprint is up to date, navigate to your settings window visiting: http://octopi.local/ 
 
@@ -72,29 +72,31 @@ https://github.com/UnchartedBull/OctoDash/wiki/Installation#manual-installation
 
 f. During the setup you may get and prompt indicating that ? Please specify OctoPrints full virtualenv path manually (no trailing slash) 
 it should be either: 
-> /home
 
-> /home/octoprint/OctoPrint/venv
+    /home
+    /home/octoprint/OctoPrint/venv
 
 g. If there are any issues visit the official troubleshooting page: https://github.com/UnchartedBull/OctoDash/wiki/Troubleshooting
 
 ## 4. Installing GPIO Screen on your raspberry PI: Adafruit PiTFT 3.5" Resistive touchscreen
 
 a. Navigate to the official resources:
-> https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate
 
-> https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install-2
+a1. https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate
+
+a2. https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install-2
 
 b. If installing Raspberry Pi upside down and using 270 instead of 90 for landscape rotation, the screen input will have the axis reversed.
 Therefore install lightdm > Install Adafruit screen > Remove lightdm:
 
 **Installing LigthDM**
-> sudo apt update
 
-> sudo apt install lightdm 
+    sudo apt update
+    sudo apt install lightdm 
 
 **Installing Screen: Interactive installation**
-> sudo python3 adafruit-pitft.py
+
+    sudo python3 adafruit-pitft.py
 
 * On the prompt: Would you like the console to appear on the PiTFT display? Indicate No(n)
 
@@ -105,21 +107,25 @@ Therefore install lightdm > Install Adafruit screen > Remove lightdm:
 
 ![image](https://user-images.githubusercontent.com/73203110/186895479-1369a810-d994-4d7f-9e40-adc054bacaf7.png)
 
-> sudo apt remove lightdm 
+    sudo apt remove lightdm 
 
 * Finally reboot your Pi, it all should be working otherwise check [Issues](https://github.com/UnchartedBull/OctoDash/issues/1029)
 
-> Sudo reboot 
+
+    sudo reboot
+
 
 c. If the screen is laggy you might need to overclock your raspberry pi and update its screen refresh rate
 
-> sudo nano /boot/config.txt
+    sudo nano /boot/config.txt
 
-> Scroll down to the section "#uncomment to overclock the arm. 700MHZ is the default" and uncomment the second line "arm_freq=800"
+> Scroll down to the section "#uncomment to overclock the arm. 700MHZ is the default" and uncomment the second line 
 
-> Scroll down to the section # --- added by adafruit-pitft-helper -
+    arm_freq=800
 
-> Switch the speed to 60000000 and fps to 60: dtoverlay=pitft35-resistive,rotate=90,speed=60000000,fps=60 
+> Scroll down to the section # --- added by adafruit-pitft-helper - and switch the speed to 60000000 and fps to 60: 
+
+    dtoverlay=pitft35-resistive,rotate=90,speed=60000000,fps=60 
 
 d. Octodash should be up and running, complete the setup wizard to connect it to OctoPrint, you can simplify the process by requesting the API key and approving it on http://octopi.local/ 
 
@@ -140,47 +146,38 @@ e. By default Octodash will enter sleep mode if Octoprint is not setup properly,
 
 a. Navigate to the official resources:
 
-> https://github.com/CytronTechnologies/xpt2046-LCD-Driver-for-Raspberry-Pi
+https://github.com/CytronTechnologies/xpt2046-LCD-Driver-for-Raspberry-Pi
 
 Or run the following commands:
 
-> git clone https://github.com/goodtft/LCD-show.git
-
-> sudo chmod -R 755 LCD-show
-
-> cd LCD-show/
-
-> sudo ./LCD35-show
-
-> cd ../LCD-show/
-
-> sudo ./rotate.sh 180
+    git clone https://github.com/goodtft/LCD-show.git
+    sudo chmod -R 755 LCD-show
+    cd LCD-show/
+    sudo ./LCD35-show
+    cd ../LCD-show/
+    sudo ./rotate.sh 180
 
 
 b. If installing Raspberry Pi upside down and using 270 instead of 90 for landscape rotation, the screen input will have the axis reversed.
 Therefore install xinput_calibrator , follow the guide on 
 
-> https://www.thingsconnected.io/raspberry-pi-7-inch-touch-screen-calibration/
+https://www.thingsconnected.io/raspberry-pi-7-inch-touch-screen-calibration/
 
 Or run the following commands
 
-> sudo apt-get install libx11-dev libxext-dev libxi-dev x11proto-input-dev
-
-> .wget http://github.com/downloads/tias/xinput_calibrator/xinput_calibrator-0.7.5.tar.gz
-
-> tar -zxvf xinput_calibrator-0.7.5.tar.gz
-
-> ./configure
-
-> make
-
-> sudo make install
-
-> xinput_calibrator
+    sudo apt-get install libx11-dev libxext-dev libxi-dev x11proto-input-dev
+    .wget http://github.com/downloads/tias/xinput_calibrator/xinput_calibrator-0.7.5.tar.gz
+    tar -zxvf xinput_calibrator-0.7.5.tar.gz
+    ./configure
+    make
+    sudo make install
+    xinput_calibrator
 
 Once the calibration is done copy the results shown on Putty to 99-calibration.conf
 
-> sudo nano /etc/X11/xorg.conf.d/99-calibration.conf
+    sudo nano /etc/X11/xorg.conf.d/99-calibration.conf
+
+***
 
     Section "InputClass"
             Identifier      "calibration"
@@ -194,16 +191,24 @@ Once the calibration is done copy the results shown on Putty to 99-calibration.c
 If you get the error:  Unable to connect to X server
 
 run
-> export DISPLAY=:0.0
 
-> xinput_calibrator
+    export DISPLAY=:0.0
+    xinput_calibrator
 
 
 c. If the screen is laggy you might need to overclock your raspberry pi and update its screen refresh rate
 
-> sudo nano /boot/config.txt
+    sudo nano /boot/config.txt
 
-> Scroll down to the section dtoverlay=tft35a:rotate=270 and swap it to dtoverlay=tft35a:rotate=270,speed=60000000,fps=60 this will switch the screen speed to 60000000 and the screen fps to 60
+> Scroll down to the section 
+
+    dtoverlay=tft35a:rotate=270 
+
+> And swap it to 
+
+    dtoverlay=tft35a:rotate=270,speed=60000000,fps=60
+
+> This will switch the screen speed to 60000000 and the screen fps to 60
 
 
 d. Octodash should be up and running, complete the setup wizard to connect it to OctoPrint, you can simplify the process by requesting the API key and approving it on http://octopi.local/ 

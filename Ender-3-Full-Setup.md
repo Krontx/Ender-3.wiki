@@ -161,7 +161,7 @@ Or run the following commands:
     sudo ./rotate.sh 180
 
 
-b. If installing Raspberry Pi upside down and using 270 instead of 90 for landscape rotation, the screen input will have the axis reversed.
+b. If installing Raspberry Pi upside down and using 180 instead of 90 for landscape rotation, the screen input will have the axis reversed.
 Therefore install xinput_calibrator , follow the guide on 
 
 https://www.thingsconnected.io/raspberry-pi-7-inch-touch-screen-calibration/

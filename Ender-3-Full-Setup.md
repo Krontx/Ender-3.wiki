@@ -250,45 +250,45 @@ b. Some plugins require extra configuration:
 
 * Collection > Gcode script
 
-M140 S60 ; starting by heating the bed for nominal mesh accuracy
-G28      ; home all axes
-M420 S0  ; Turning off bed leveling while probing, if firmware is set to restore after G28
-M190 S60 ; waiting until the bed is fully warmed up
-M155 S30 ; reduce temperature reporting rate to reduce output pollution
-@BEDLEVELVISUALIZER	; tell the plugin to watch for reported mesh
-G29 T	   ; run bilinear probing
-M155 S3  ; reset temperature reporting
-M106 S0 ;Turn-off fan
-M104 S0 ;Turn-off hotend
-M140 S0 ;Turn-off bed
-M84 X Y E ;Disable all steppers but Z
+    M140 S60 ; starting by heating the bed for nominal mesh accuracy
+    G28      ; home all axes
+    M420 S0  ; Turning off bed leveling while probing, if firmware is set to restore after G28
+    M190 S60 ; waiting until the bed is fully warmed up
+    M155 S30 ; reduce temperature reporting rate to reduce output pollution
+    @BEDLEVELVISUALIZER	; tell the plugin to watch for reported mesh
+    G29 T	   ; run bilinear probing
+    M155 S3  ; reset temperature reporting
+    M106 S0 ;Turn-off fan
+    M104 S0 ;Turn-off hotend
+    M140 S0 ;Turn-off bed
+    M84 X Y E ;Disable all steppers but Z
 
 > Continous Print:
 
 * Bed Clearing script
 
-M190 R35; Wait until bed is 35 degrees
-G1 X90 Y225 Z20 F3000; Move up and back
-M300 S3520 P200;A7
-M300 S4698.63 P200;D8
-M300 S5274.04 P200;E8
-M300 S6271.93 P200;G8
-G1 X90 Y225 Z1 F3000; lower
-G1 X90 Y1 Z1 2000; Remove print
-G1 X90 Y30 Z1 8000; shake it
-G1 X90 Y1 Z1 8000; shake it
-G1 X90 Y30 Z1 8000; shake it
-G92 E0 ;Reset Extruder
-G1 Z10 F3000 ;Move Z Axis up
-G28 ;Home
-G1 Z5 F3000 ;Move Z Axis up
+    M190 R35; Wait until bed is 35 degrees
+    G1 X90 Y225 Z20 F3000; Move up and back
+    M300 S3520 P200;A7
+    M300 S4698.63 P200;D8
+    M300 S5274.04 P200;E8
+    M300 S6271.93 P200;G8
+    G1 X90 Y225 Z1 F3000; lower
+    G1 X90 Y1 Z1 2000; Remove print
+    G1 X90 Y30 Z1 8000; shake it
+    G1 X90 Y1 Z1 8000; shake it
+    G1 X90 Y30 Z1 8000; shake it
+    G92 E0 ;Reset Extruder
+    G1 Z10 F3000 ;Move Z Axis up
+    G28 ;Home
+    G1 Z5 F3000 ;Move Z Axis up
 
 * Finished script
 
-M18 ; disable steppers
-M104 T0 S0 ; extruder heater off
-M140 S0 ; heated bed heater off
-M300 S880 P300 ; beep to show its finished
+    M18 ; disable steppers
+    M104 T0 S0 ; extruder heater off
+    M140 S0 ; heated bed heater off
+    M300 S880 P300 ; beep to show its finished
 
 > Cura Thumbnails
 

@@ -213,7 +213,7 @@ c. If the screen is laggy you might need to overclock your raspberry pi and upda
 
 > And swap it to 
 
-    dtoverlay=tft35a:rotate=270,speed=60000000,fps=60
+    dtoverlay=tft35a:rotate=270,fps=60
 
 > This will switch the screen speed to 60000000 and the screen fps to 60
 

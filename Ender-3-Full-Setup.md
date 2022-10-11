@@ -251,7 +251,9 @@ b. Some plugins require extra configuration:
 * Collection > Gcode script
 
     M140 S60 ; starting by heating the bed for nominal mesh accuracy
+
     G28      ; home all axes
+
     M420 S0  ; Turning off bed leveling while probing, if firmware is set to restore after G28
     M190 S60 ; waiting until the bed is fully warmed up
     M155 S30 ; reduce temperature reporting rate to reduce output pollution

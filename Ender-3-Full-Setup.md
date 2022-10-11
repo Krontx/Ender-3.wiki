@@ -150,6 +150,42 @@ or run the following commands
 > cd ../LCD-show/
 > sudo ./rotate.sh 180
 
+
+b. If installing Raspberry Pi upside down and using 270 instead of 90 for landscape rotation, the screen input will have the axis reversed.
+Therefore install xinput_calibrator , follow the guide on 
+
+> https://www.thingsconnected.io/raspberry-pi-7-inch-touch-screen-calibration/
+
+Or run the following:
+
+> sudo apt-get install libx11-dev libxext-dev libxi-dev x11proto-input-dev
+> .wget http://github.com/downloads/tias/xinput_calibrator/xinput_calibrator-0.7.5.tar.gz
+> tar -zxvf xinput_calibrator-0.7.5.tar.gz
+> ./configure
+> make
+> sudo make install
+> xinput_calibrator
+
+Once the calibration is done copy the results shown on Putty to 99-calibration.conf
+
+> sudo nano /etc/X11/xorg.conf.d/99-calibration.conf
+
+Section "InputClass"
+        Identifier      "calibration"
+        MatchProduct    "ADS7846 Touchscreen"
+        Option  "Calibration"   "3969 223 239 3912"
+        Option  "SwapAxes"      "0"
+        Option "InvertY" "true"
+        Option "InvertX" "true"
+EndSection
+
+
+If you get the error:  Unable to connect to X server
+
+run
+> export DISPLAY=:0.0
+> xinput_calibrator
+
 ## 5. Setting up Octoprint
 
 a. Install popular plugins

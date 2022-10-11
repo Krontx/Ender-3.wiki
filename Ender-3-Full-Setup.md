@@ -142,7 +142,7 @@ a. Navigate to the official resources:
 
 > https://github.com/CytronTechnologies/xpt2046-LCD-Driver-for-Raspberry-Pi
 
-or run the following commands
+Or run the following commands:
 
 > git clone https://github.com/goodtft/LCD-show.git
 
@@ -162,7 +162,7 @@ Therefore install xinput_calibrator , follow the guide on
 
 > https://www.thingsconnected.io/raspberry-pi-7-inch-touch-screen-calibration/
 
-Or run the following:
+Or run the following commands
 
 > sudo apt-get install libx11-dev libxext-dev libxi-dev x11proto-input-dev
 

@@ -182,7 +182,7 @@ Once the calibration is done copy the results shown on Putty to 99-calibration.c
 
 > sudo nano /etc/X11/xorg.conf.d/99-calibration.conf
 
-        Section "InputClass"
+       Section "InputClass"
 
         Identifier      "calibration"
         MatchProduct    "ADS7846 Touchscreen"
@@ -190,7 +190,7 @@ Once the calibration is done copy the results shown on Putty to 99-calibration.c
         Option  "SwapAxes"      "0"
         Option "InvertY" "true"
         Option "InvertX" "true"
-       EndSection
+      EndSection
 
 If you get the error:  Unable to connect to X server
 

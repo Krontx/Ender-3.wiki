@@ -204,7 +204,7 @@ c. If the screen is laggy you might need to overclock your raspberry pi and upda
 
 > sudo nano /boot/config.txt
 
-> Scroll down to the section dtoverlay=tft35a:rotate=270 and swap it to dtoverlay=tft35a:rotate=270,speed=60000000,fps=60 this will switch the screeb speed to 60000000 and the screen fps to 60
+> Scroll down to the section dtoverlay=tft35a:rotate=270 and swap it to dtoverlay=tft35a:rotate=270,speed=60000000,fps=60 this will switch the screen speed to 60000000 and the screen fps to 60
 
 
 d. Octodash should be up and running, complete the setup wizard to connect it to OctoPrint, you can simplify the process by requesting the API key and approving it on http://octopi.local/ 

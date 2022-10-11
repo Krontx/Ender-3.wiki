@@ -139,15 +139,21 @@ e. By default Octodash will enter sleep mode if Octoprint is not setup properly,
 
 
 a. Navigate to the official resources:
+
 > https://github.com/CytronTechnologies/xpt2046-LCD-Driver-for-Raspberry-Pi
 
 or run the following commands
 
 > git clone https://github.com/goodtft/LCD-show.git
+
 > sudo chmod -R 755 LCD-show
+
 > cd LCD-show/
+
 > sudo ./LCD35-show
+
 > cd ../LCD-show/
+
 > sudo ./rotate.sh 180
 
 
@@ -159,11 +165,17 @@ Therefore install xinput_calibrator , follow the guide on
 Or run the following:
 
 > sudo apt-get install libx11-dev libxext-dev libxi-dev x11proto-input-dev
+
 > .wget http://github.com/downloads/tias/xinput_calibrator/xinput_calibrator-0.7.5.tar.gz
+
 > tar -zxvf xinput_calibrator-0.7.5.tar.gz
+
 > ./configure
+
 > make
+
 > sudo make install
+
 > xinput_calibrator
 
 Once the calibration is done copy the results shown on Putty to 99-calibration.conf
@@ -184,7 +196,30 @@ If you get the error:  Unable to connect to X server
 
 run
 > export DISPLAY=:0.0
+
 > xinput_calibrator
+
+
+c. If the screen is laggy you might need to overclock your raspberry pi and update its screen refresh rate
+
+> sudo nano /boot/config.txt
+
+> Scroll down to the section dtoverlay=tft35a:rotate=270 and swap it to dtoverlay=tft35a:rotate=270,speed=60000000,fps=60 this will switch the screeb speed to 60000000 and the screen fps to 60
+
+
+d. Octodash should be up and running, complete the setup wizard to connect it to OctoPrint, you can simplify the process by requesting the API key and approving it on http://octopi.local/ 
+
+![image](https://user-images.githubusercontent.com/73203110/186899211-446dc55a-8666-4e23-b592-382c513d44fa.png)
+
+e. By default Octodash will enter sleep mode if Octoprint is not setup properly, therefore perform the following fixes:
+
+* On Octoprint enable  **Save connection settings** and **Auto-connect on server startup**.
+
+![image](https://user-images.githubusercontent.com/73203110/186899592-fb9a5264-c028-491b-940d-755179d4b16b.png)
+
+* On Octoprint settings enable Allow Cross Origin Resource Sharing (CORS)
+
+![image](https://user-images.githubusercontent.com/73203110/186900018-8ca23bf0-1acf-4043-b9a5-c277e06cb1c5.png)
 
 ## 5. Setting up Octoprint
 

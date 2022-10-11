@@ -151,8 +151,10 @@ https://github.com/CytronTechnologies/xpt2046-LCD-Driver-for-Raspberry-Pi
 
 Or run the following commands:
 
+    sudo apt-get install xserver-xorg-video-fbturbo    
+    sudo rm -rf LCD-show    
     git clone https://github.com/goodtft/LCD-show.git
-    sudo chmod -R 755 LCD-show
+    chmod -R 755 LCD-show
     cd LCD-show/
     sudo ./LCD35-show
     cd ../LCD-show/

@@ -250,84 +250,84 @@ b. Some plugins require extra configuration:
 
 * Collection > Gcode script
 
-    M140 S60 ; starting by heating the bed for nominal mesh accuracy
-
-    G28      ; home all axes
-
-    M420 S0  ; Turning off bed leveling while probing, if firmware is set to restore after G28
-    M190 S60 ; waiting until the bed is fully warmed up
-    M155 S30 ; reduce temperature reporting rate to reduce output pollution
-    @BEDLEVELVISUALIZER	; tell the plugin to watch for reported mesh
-    G29 T	   ; run bilinear probing
-    M155 S3  ; reset temperature reporting
-    M106 S0 ;Turn-off fan
-    M104 S0 ;Turn-off hotend
-    M140 S0 ;Turn-off bed
-    M84 X Y E ;Disable all steppers but Z
+      M140 S60 ; starting by heating the bed for nominal mesh accuracy
+      G28      ; home all axes
+      M420 S0  ; Turning off bed leveling while probing, if firmware is set to restore after G28
+      M190 S60 ; waiting until the bed is fully warmed up
+      M155 S30 ; reduce temperature reporting rate to reduce output pollution
+      @BEDLEVELVISUALIZER	; tell the plugin to watch for reported mesh
+      G29 T	   ; run bilinear probing
+      M155 S3  ; reset temperature reporting
+      M106 S0 ;Turn-off fan
+      M104 S0 ;Turn-off hotend
+      M140 S0 ;Turn-off bed
+      M84 X Y E ;Disable all steppers but Z
 
 > Continous Print:
 
 * Bed Clearing script
 
-    M190 R35; Wait until bed is 35 degrees
-    G1 X90 Y225 Z20 F3000; Move up and back
-    M300 S3520 P200;A7
-    M300 S4698.63 P200;D8
-    M300 S5274.04 P200;E8
-    M300 S6271.93 P200;G8
-    G1 X90 Y225 Z1 F3000; lower
-    G1 X90 Y1 Z1 2000; Remove print
-    G1 X90 Y30 Z1 8000; shake it
-    G1 X90 Y1 Z1 8000; shake it
-    G1 X90 Y30 Z1 8000; shake it
-    G92 E0 ;Reset Extruder
-    G1 Z10 F3000 ;Move Z Axis up
-    G28 ;Home
-    G1 Z5 F3000 ;Move Z Axis up
+      M190 R35; Wait until bed is 35 degrees
+      G1 X90 Y225 Z20 F3000; Move up and back
+      M300 S3520 P200;A7
+      M300 S4698.63 P200;D8
+      M300 S5274.04 P200;E8
+      M300 S6271.93 P200;G8
+      G1 X90 Y225 Z1 F3000; lower
+      G1 X90 Y1 Z1 2000; Remove print
+      G1 X90 Y30 Z1 8000; shake it
+      G1 X90 Y1 Z1 8000; shake it
+      G1 X90 Y30 Z1 8000; shake it
+      G92 E0 ;Reset Extruder
+      G1 Z10 F3000 ;Move Z Axis up
+      G28 ;Home
+      G1 Z5 F3000 ;Move Z Axis up
 
 * Finished script
 
-    M18 ; disable steppers
-    M104 T0 S0 ; extruder heater off
-    M140 S0 ; heated bed heater off
-    M300 S880 P300 ; beep to show its finished
+      M18 ; disable steppers
+      M104 T0 S0 ; extruder heater off
+      M140 S0 ; heated bed heater off
+      M300 S880 P300 ; beep to show its finished
 
 > Cura Thumbnails
 
-* Use inline thumbnails. Enable
-* Scale image. Enable and 50%
-* Position inline image to the left. Enable
-* Align image. Left
-* Set file list height. 306px
+    Use inline thumbnails. Enable
+    Scale image. Enable and 50%
+    Position inline image to the left. Enable
+    Align image. Left
+    Set file list height. 306px
 
 > File manager 
 
-*Enable Checkboxes
+    Enable Checkboxes
 
 > Firmware Check
 
-* Disable warnings of severity "info"
-Check this to disable warnings from firmware checks that are only of informational "heads-up" nature, like running a firmware development build.
+    Disable warnings of severity "info"
+    Check this to disable warnings from firmware checks that are only of informational "heads-up" nature, 
+    like running a firmware development build.
 
 > Spool Manager
 
-* General > Currency symbol > RD$
+    General > Currency symbol > RD$
 
 > Tab order
 
-* Gcodeviewer >  fas fa-file-alt    > Magenta > No tab name
-* Control     >  fas fa-arrows-alt  >   Red   > No tab name
-* Bed level   >  fas fa-bed         >   Blue  > No tab name
-* Temp        >  fas fa-thermometer >   Cyan  > No tab name
-* Terminal    >  fas fa-terminal    >  Green  > No tab name
-* Timelapse   >  fas fa-camera-retr > Orange  > No tab name
-* Cont Print  >  fas fa-retweet     > Purple  > No tab name
-* Spool Man   >  fas fa-database    > Green   > No tab name
-* File Man    >  far fa-folder-open > Black   > No tab name
+    Gcodeviewer >  fas fa-file-alt    > Magenta > No tab name
+    Control     >  fas fa-arrows-alt  >   Red   > No tab name
+    Bed level   >  fas fa-bed         >   Blue  > No tab name
+    Temp        >  fas fa-thermometer >   Cyan  > No tab name
+    Terminal    >  fas fa-terminal    >  Green  > No tab name
+    Timelapse   >  fas fa-camera-retr > Orange  > No tab name
+    Cont Print  >  fas fa-retweet     > Purple  > No tab name
+    Spool Man   >  fas fa-database    > Green   > No tab name
+    File Man    >  far fa-folder-open > Black   > No tab name
 
 > Display Layer progress
 
-* Show missing Layer-Indicator Warning after file selection > Disable
+    Show missing Layer-Indicator Warning after file selection > Disable
+
 ## 6. Preparing Slicer
 
 a. Download and install Cura: [Here](https://ultimaker.com/software/ultimaker-cura)
@@ -350,45 +350,30 @@ f. Add Cura Thumbnails to the post-processing tab, define 300px for width and he
 
 
 **Start G-code**
-> ; Ender 3 Custom Start G-code
 
-> G92 E0 ; Reset Extruder
-
-> G28 ; Home all axes
-
-> @BEDLEVELVISUALIZER
-
-> G29 ; Auto bed-level (BL-Touch)
-
-> G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
-
-> G1 X0.1 Y20 Z0.3 F5000.0 ; Move to start position
-
-> G1 X0.1 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line
-
-> G1 X0.4 Y200.0 Z0.3 F5000.0 ; Move to side a little
-
-> G1 X0.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line
-
-> G92 E0 ; Reset Extruder
-
-> G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
-
-> G1 X5 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish
+    ; Ender 3 Custom Start G-code
+    G92 E0 ; Reset Extruder
+    G28 ; Home all axes
+    @BEDLEVELVISUALIZER
+    G29 ; Auto bed-level (BL-Touch)
+    G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
+    G1 X0.1 Y20 Z0.3 F5000.0 ; Move to start position
+    G1 X0.1 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line
+    G1 X0.4 Y200.0 Z0.3 F5000.0 ; Move to side a little
+    G1 X0.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line
+    G92 E0 ; Reset Extruder
+    G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
+    G1 X5 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish
 
 
 **End G-code**
-> G91 ;Relative positioning
 
-> G1 E-2 F2700 ;Retract a bit
-
-> G1 E-2 Z0.2 F2400 ;Retract and raise Z
-
-> G1 X5 Y5 F3000 ;Wipe out
-
-> G1 Z10 ;Raise Z more
-
-> G90 ;Absolute positioning
+    G91 ;Relative positioning
+    G1 E-2 F2700 ;Retract a bit
+    G1 E-2 Z0.2 F2400 ;Retract and raise Z
+    G1 X5 Y5 F3000 ;Wipe out
+    G1 Z10 ;Raise Z more
+    G90 ;Absolute positioning
 
 ## 7. Setting up the firmware (Custom Board SKR Mini E3 V2)
 
@@ -406,86 +391,61 @@ f. Using Platform IO open the firmware files and start modifying the firmware to
 
 g. On Configuration.h the following must be tweaked/ uncommented
 
-> #define CUSTOM_MACHINE_NAME "RobotoPrint"
+    #define CUSTOM_MACHINE_NAME "RobotoPrint"
 
 
 ***
 
-> #define PIDTEMP
-
->> #define DEFAULT_Kp  23.90
-
->> #define DEFAULT_Ki   1.65
-
->> #define DEFAULT_Kd  86.50
+    #define PIDTEMP
+        #define DEFAULT_Kp  23.90
+        #define DEFAULT_Ki   1.65
+        #define DEFAULT_Kd  86.50
 
 ***
 
 
-> #define PIDTEMPBED
-
->> #define DEFAULT_bedKp 197.28
-
->> #define DEFAULT_bedKi 37.36
-
->> #define DEFAULT_bedKd 694.44
+    #define PIDTEMPBED
+        #define DEFAULT_bedKp 197.28
+        #define DEFAULT_bedKi 37.36
+        #define DEFAULT_bedKd 694.44
 
 ***
 
 
-> #define PREVENT_COLD_EXTRUSION
+    #define PREVENT_COLD_EXTRUSION
 
 ***
 
-> #define DEFAULT_AXIS_STEPS_PER_UNIT   { 80, 80, 400, 141.5 }
+    #define DEFAULT_AXIS_STEPS_PER_UNIT   { 80, 80, 400, 141.5 }
 
 ***
 
-> #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
-
-> #define USE_PROBE_FOR_Z_HOMING
-
-> #define BLTOUCH
-
-> #define GRID_MAX_POINTS_X 3
-
-> #define Z_MIN_PROBE_REPEATABILITY_TEST
-
-> #define Z_SAFE_HOMING
-
-> #define NOZZLE_TO_PROBE_OFFSET { -40, -10, -0.85 }
-
-> #if PROBE_SELECTED && !IS_KINEMATIC
-
-> > #define PROBING_MARGIN_LEFT 30
-
-> > #define PROBING_MARGIN_RIGHT 30
-
-> > #define PROBING_MARGIN_FRONT 25 
-
-> > #define PROBING_MARGIN_BACK 25
+    #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+    #define USE_PROBE_FOR_Z_HOMING
+    #define BLTOUCH
+    #define GRID_MAX_POINTS_X 3
+    #define Z_MIN_PROBE_REPEATABILITY_TEST
+    #define Z_SAFE_HOMING
+    #define NOZZLE_TO_PROBE_OFFSET { -40, -10, -0.85 }
+    #if PROBE_SELECTED && !IS_KINEMATIC
+        #define PROBING_MARGIN_LEFT 30
+        #define PROBING_MARGIN_RIGHT 30
+        #define PROBING_MARGIN_FRONT 25 
+        #define PROBING_MARGIN_BACK 25
 
 ***
 
-> #define AUTO_BED_LEVELING_BILINEAR
-
-
-> #define LCD_BED_LEVELING
-
-
-> #define LCD_BED_TRAMMING
+    #define AUTO_BED_LEVELING_BILINEAR
+    #define LCD_BED_LEVELING
+    #define LCD_BED_TRAMMING
 
 
 ***
 
 
-> #define X_BED_SIZE 235
-
-
-> #define Y_BED_SIZE 235
-
-
-> #define Z_MAX_POS 250
+    #define X_BED_SIZE 235
+    #define Y_BED_SIZE 235
+    #define Z_MAX_POS 250
 
 
 ***
@@ -493,37 +453,29 @@ g. On Configuration.h the following must be tweaked/ uncommented
 
 h. On Configuration_adv.h the following must be tweaked/ uncommented
 
-> #define POWER_LOSS_RECOVERY
+
+    #define BABYSTEPPING
+    #define BABYSTEP_ZPROBE_OFFSET
 
 
 ***
 
-> #define BABYSTEPPING
-
-> #define BABYSTEP_ZPROBE_OFFSET
-
+    #define PROBE_OFFSET_WIZARD 
 
 ***
 
-> #define PROBE_OFFSET_WIZARD 
+    #define LIN_ADVANCE
+    #define LIN_ADVANCE_K 0.5
 
 ***
 
-> #define LIN_ADVANCE
-
-> #define LIN_ADVANCE_K 0.5
+    #define ADVANCED_PAUSE_FEATURE
 
 ***
 
-> #define ADVANCED_PAUSE_FEATURE
-
-***
-
-  #define MARLIN_BRICKOUT
-
-  #define MARLIN_INVADERS
-
-  #define MARLIN_SNAKE
+    #define MARLIN_BRICKOUT
+    #define MARLIN_INVADERS
+    #define MARLIN_SNAKE
 
 ***
 

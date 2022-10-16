@@ -480,6 +480,14 @@ h. On Configuration_adv.h the following must be tweaked/ uncommented
 
 ***
 
+
+#define BLTOUCH_HS_MODE true
+#define BLTOUCH_DELAY 300
+#define Z_PROBE_FEEDRATE_FAST (20*60)
+#define DEFAULT_MAX_FEEDRATE          { 500, 500, 20, 25 }
+
+***
+
     #define MARLIN_BRICKOUT
     #define MARLIN_INVADERS
     #define MARLIN_SNAKE

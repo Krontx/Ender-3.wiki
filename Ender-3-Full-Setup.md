@@ -404,17 +404,17 @@ g. On Configuration.h the following must be tweaked/ uncommented
 ***
 
     #define PIDTEMP
-        #define DEFAULT_Kp  23.90
-        #define DEFAULT_Ki   1.65
-        #define DEFAULT_Kd  86.50
+        #define DEFAULT_Kp  21.73
+        #define DEFAULT_Ki   1.54
+        #define DEFAULT_Kd  76.55
 
 ***
 
 
     #define PIDTEMPBED
-        #define DEFAULT_bedKp 197.28
-        #define DEFAULT_bedKi 37.36
-        #define DEFAULT_bedKd 694.44
+        #define DEFAULT_bedKp 131.14
+        #define DEFAULT_bedKi 22.15
+        #define DEFAULT_bedKd 517.56
 
 ***
 

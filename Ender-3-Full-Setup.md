@@ -452,7 +452,7 @@ g. On Configuration.h the following must be tweaked/ uncommented
 
     #define X_BED_SIZE 235
     #define Y_BED_SIZE 235
-    #define Z_MAX_POS 250
+    #define Z_MAX_POS 230
 
 
 ***

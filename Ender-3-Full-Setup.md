@@ -398,7 +398,7 @@ f. Using Platform IO open the firmware files and start modifying the firmware to
 
 g. On Configuration.h the following must be tweaked/ uncommented
 
-    #define CUSTOM_MACHINE_NAME "RobotoPrint"
+    #define CUSTOM_MACHINE_NAME "Phoenix"
 
 
 ***

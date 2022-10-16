@@ -487,6 +487,7 @@ h. On Configuration_adv.h the following must be tweaked/ uncommented
 #define DEFAULT_MAX_FEEDRATE          { 500, 500, 20, 25 }
 #define XY_PROBE_FEEDRATE (150*60)
 #define Z_CLEARANCE_BETWEEN_PROBES  3
+#define HOMING_FEEDRATE_MM_M { (150*60), (150*60), (10*60) }
 
 ***
 

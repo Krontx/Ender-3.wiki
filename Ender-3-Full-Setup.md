@@ -485,6 +485,8 @@ h. On Configuration_adv.h the following must be tweaked/ uncommented
 #define BLTOUCH_DELAY 300
 #define Z_PROBE_FEEDRATE_FAST (20*60)
 #define DEFAULT_MAX_FEEDRATE          { 500, 500, 20, 25 }
+#define XY_PROBE_FEEDRATE (150*60)
+#define Z_CLEARANCE_BETWEEN_PROBES  3
 
 ***
 

@@ -55,16 +55,18 @@ c. SSH Default credendials are:
 
 
 d. Set the DNS name resolution so that it always work
-a. Set static IP for the Pi in the router
-b. Modify the hosts file c:\Windows\System32\Drivers\etc\hosts and map the proper ip to the local address xx.xx.xx.xx  octopi.local
-c. Have the Raspberry Pi properly broadcast its network name
+
+1. Set static IP for the Pi in the router
+
+2. Modify the hosts file c:\Windows\System32\Drivers\etc\hosts and map the proper ip to the local address xx.xx.xx.xx  octopi.local
+3. Have the Raspberry Pi properly broadcast its network name
 
         sudo apt-get update
         sudo apt-get install samba samba-common-bin
         sudo cp /etc/samba/smb.conf /etc/samba/smb.conf.save
         sudo nano /etc/samba/smb.conf
 
-on the [global] section add any missing lines
+4. On the [global] section add any missing lines
 
        [global]
          workgroup = WORKGROUP

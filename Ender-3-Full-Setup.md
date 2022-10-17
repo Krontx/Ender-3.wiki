@@ -48,8 +48,11 @@ e. Complete the setup Wizard for OctoPI, your installation is up and running
 ## 2. Connect to your Raspberry PI using SSH
 
 a. Download and install PUTTY from: [Official](https://www.putty.org/)  or [Direct link](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
 b. Connect to the raspberry Pi using its IP 
+
 c. SSH Default credendials are: 
+
 * username: pi
 * password: raspberry
 
@@ -74,7 +77,7 @@ d. Set the DNS name resolution so that it always work
          netbios name=octopi/phoenix/pegasus
          server string=OctoPrint on Raspbian
 
-d. If still need additional help go to : [here](https://howchoo.com/g/mgi3mdnlnjq/how-to-log-in-to-a-raspberry-pi-via-ssh)
+e. If still need additional help go to : [here](https://howchoo.com/g/mgi3mdnlnjq/how-to-log-in-to-a-raspberry-pi-via-ssh)
 
 ## 3. Installing Octodash
 

@@ -272,6 +272,14 @@ a. Install popular plugins
 * Obico for OctoPrint
 * SpoolManager Plugin
 * Tab Order
+* Simple emergency stop
+* Octoprint Dashboard
+* Octoprint Telegram
+* Exclude region
+* Firmware updater
+* Heater timeout
+* Printer statistics
+* Themeify
 
 
 b. Some plugins require extra configuration:
